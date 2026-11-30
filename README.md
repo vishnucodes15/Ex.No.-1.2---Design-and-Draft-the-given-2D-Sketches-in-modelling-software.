@@ -13,16 +13,16 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
 ## PROCEDURE
- 1.Open Fusion 360, create a new sketch, and draw the center lines.
- 2.Draw all the inner holes and outer circles using the given dimensions.
- 3.Connect the outer circles using straight lines and tangent connection, then trim the extra lines.
- 4.Create the central ring and cut the six slots using the rectangle, circular pattern, and trim tools.
- 5.Extrude the completed sketch and save the file.
- ## SKETCH
+ 1. Open Fusion 360, create a new sketch, and draw the center lines.
+ 2. Draw all the inner holes and outer circles using the given dimensions.
+ 3. Connect the outer circles using straight lines and tangent connection, then trim the extra lines.
+ 4. Create the central ring and cut the six slots using the rectangle, circular pattern, and trim tools.
+ 5. Extrude the completed sketch and save the file.
+## SKETCH
 <img width="622" height="485" alt="image" src="https://github.com/user-attachments/assets/21f705f8-bed4-473c-be3b-f5f205fe40cd" />
 
 
- ## OUTPUT
+## OUTPUT
  <img width="912" height="637" alt="image" src="https://github.com/user-attachments/assets/237ff07a-37ad-4c08-a263-bceb6aef7acb" />
 
  
