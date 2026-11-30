@@ -12,7 +12,7 @@
  3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
- ## PROCEDURE
+## PROCEDURE
  1.Open Fusion 360, create a new sketch, and draw the center lines.
  2.Draw all the inner holes and outer circles using the given dimensions.
  3.Connect the outer circles using straight lines and tangent connection, then trim the extra lines.
